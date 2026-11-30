@@ -3,7 +3,7 @@
   "name": "Luminoctis",
   "description": "A full makeover for Zen: tab strip on top, slim side rail with workspaces, pins and media players, Luminoctis Home (clock, search, shortcuts, notes, focus timer, wallpapers), glass window modes, 9 editable palettes and interface sounds. Windows. Restart Zen after enabling or disabling. Settings: right-click the side rail.",
   "author": "LaithsShadow",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "homepage": "https://github.com/Luminoctis/Luminoctis-Sine",
   "image": "https://raw.githubusercontent.com/Luminoctis/Luminoctis-Sine/main/assets/screenshots/home.jpg",
   "readme": "https://raw.githubusercontent.com/Luminoctis/Luminoctis-Sine/main/README.md",
@@ -30,15 +30,6 @@
         "chrome://browser/content/browser.xhtml"
       ],
       "name": "lumi-compact"
-    },
-    "js/lumi-debug.sys.mjs": {
-      "name": "lumi-debug"
-    },
-    "js/lumi-debug.uc.js": {
-      "include": [
-        "chrome://browser/content/browser.xhtml"
-      ],
-      "name": "lumi-debug"
     },
     "js/lumi-download-tab.uc.js": {
       "include": [
@@ -148,6 +139,12 @@
     "js/lumi-strict.sys.mjs": {
       "name": "lumi-strict"
     },
+    "js/lumi-sync.sys.mjs": {
+      "name": "lumi-sync"
+    },
+    "js/lumi-drive.sys.mjs": {
+      "name": "lumi-drive"
+    },
     "js/lumi-site-blur.uc.js": {
       "include": [
         "chrome://browser/content/browser.xhtml"
@@ -203,5 +200,5 @@
   ],
   "ai": "yes",
   "createdAt": "2026-10-22",
-  "updatedAt": "2026-11-21"
+  "updatedAt": "2026-11-30"
 }
